@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Notes</title>
+</head>
+<body>
+
+<h2>My Notes</h2>
+
+{% for note in notes %}
+
+    <div>
+        <h3>{{ note.title }}</h3>
+        <p>{{ note.content }}</p>
+        <hr>
+    </div>
+
+{% endfor %}
+
+</body>
+</html>
